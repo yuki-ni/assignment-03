@@ -1,0 +1,28 @@
+{
+  "name": "assignment-03",
+  "version": "1.0.0",
+  "description": "server express",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuki-ni/assignment-03.git"
+  },
+  "author": "jose chan",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yuki-ni/assignment-03/issues"
+  },
+  "homepage": "https://github.com/yuki-ni/assignment-03#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
